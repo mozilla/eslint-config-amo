@@ -1,6 +1,6 @@
 # eslint-config-amo
 
-[![CircleCI](https://circleci.com/gh/mozilla/eslint-config-amo.svg?style=svg)](https://circleci.com/gh/mozilla/eslint-config-amo) [![npm version](https://badge.fury.io/js/eslint-config-amo.svg)](https://badge.fury.io/js/eslint-config-amo)
+[![npm version](https://badge.fury.io/js/eslint-config-amo.svg)](https://badge.fury.io/js/eslint-config-amo)
 
 Shared eslint config for all amo related JS projects.
 
