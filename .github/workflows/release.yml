@@ -16,6 +16,8 @@ jobs:
     permissions:
       # Required to create the draft release.
       contents: write
+      # Required to comment the draft release on the pull request.
+      pull-requests: write
 
     steps:
       - uses: mozilla/addons/.github/actions/release@c2dc2fd5862487f41add188a13243c2e71fdaa42 # 1.3
